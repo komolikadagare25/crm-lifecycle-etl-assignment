@@ -1,0 +1,18 @@
+lead_id,first_name,last_name,email,phone,company,owner,stage,priority,score,lifetime_value,reason
+L0134,Hana,Patel,hana.patel@bright-works-57.example.com,,Bright Works 57,k.dsouza,Lost,P3,4,0,Lead marked Lost or opportunity Closed Lost
+L0110,Maya,Garcia,maya.garcia@blue-logistics-89.example.com,+919865938669,Blue Logistics 89,,Lost,P3,0,0,Lead marked Lost or opportunity Closed Lost
+L0183,Emma,Fox,emma.fox@nova-finance-35.example.com,,Nova Finance 35,,Lost,P3,0,0,Lead marked Lost or opportunity Closed Lost
+L0025,Zara,Walker,zara.walker@zen-labs-30.example.com,,Zen Labs 30,k.dsouza,Lost,P3,0,0,Lead marked Lost or opportunity Closed Lost
+L0061,Emma,Singh,emma.singh@cedar-works-49.example.com,8995559835,Cedar Works 49,s.ali,Lost,P3,0,0,Lead marked Lost or opportunity Closed Lost
+L0072,Hana,Fox,hana.fox@summit-works-14.example.com,,Summit Works 14,s.ali,Lost,P3,0,0,Lead marked Lost or opportunity Closed Lost
+L0221,Noah,Rossi,noah.rossi@bright-mobility-42.example.com,,Bright Mobility 42,a.rao,Lost,P3,0,0,Lead marked Lost or opportunity Closed Lost
+L0007,Nina,Fox,nina.fox@north-works-54.example.com,,North Works 54,a.rao,Dormant,P4,0,0,No activity for 257 days
+L0128,Ethan,Kapoor,ethan.kapoor@apex-foods-61.example.com,+919816232730,Apex Foods 61,m.chen,Dormant,P4,0,0,No activity for 323 days
+L0194,Zara,Roy,zara.roy@bright-mobility-1.example.com,+919815935671,Bright Mobility 1,a.rao,Dormant,P4,0,0,No activity for 136 days
+L0164,Olivia,Khan,olivia.khan@cedar-foods-42.example.com,3835558433,Cedar Foods 42,,Dormant,P4,0,0,No activity for 193 days
+L0077,Omar,Das,omar.das@zen-logistics-46.example.com,,Zen Logistics 46,s.ali,Dormant,P4,0,0,No activity for 215 days
+L0237,Emma,Sharma,emma.sharma@summit-works-44.example.com,,Summit Works 44,k.dsouza,Dormant,P4,0,0,No activity for 345 days
+L0202,Emma,Costa,emma.costa@bright-mobility-77.example.com,,Bright Mobility 77,s.ali,Dormant,P4,0,0,No activity for 269 days
+L0054,Emma,Kapoor,emma.kapoor@zen-works-95.example.com,,Zen Works 95,k.dsouza,Dormant,P4,0,0,No activity for 265 days
+L0115,Sofia,Walker,sofia.walker@blue-health-52.example.com,+919814809280,Blue Health 52,,Dormant,P4,0,0,No activity for 355 days
+L0171,Maya,Kapoor,maya.kapoor@nova-mobility-93.example.com,7485551306,Nova Mobility 93,m.chen,Dormant,P4,0,0,No activity for 276 days

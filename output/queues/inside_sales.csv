@@ -1,0 +1,49 @@
+lead_id,first_name,last_name,email,phone,company,owner,stage,priority,score,lifetime_value,reason
+L0185,Liam,Rossi,liam.rossi@blue-foods-50.example.com,4645555336,Blue Foods 50,k.dsouza,SQL,P1,87,0,Demo requested in the last 30 days (score 87)
+L0136,Kabir,Lee,kabir.lee@zen-works-99.example.com,+919855588495,Zen Works 99,,SQL,P1,84,0,Demo requested in the last 30 days (score 84)
+L0205,Arjun,Smith,arjun.smith@pioneer-retail-99.example.com,,Pioneer Retail 99,a.rao,SQL,P1,81,0,Demo requested in the last 30 days (score 81)
+L0009,Nina,Mehta,nina.mehta@nova-works-10.example.com,,Nova Works 10,s.ali,SQL,P1,80,0,Demo requested in the last 30 days (score 80)
+L0108,Isha,Müller,isha.muller@blue-logistics-58.example.com,9795553762,Blue Logistics 58,,SQL,P1,79,0,Demo requested in the last 30 days (score 79)
+L0214,Emma,Rossi,emma.rossi@blue-works-76.example.com,,Blue Works 76,m.chen,SQL,P1,78,0,Demo requested in the last 30 days (score 78)
+L0179,Emma,Khan,emma.khan@nova-labs-18.example.com,8635551257,Nova Labs 18,k.dsouza,SQL,P1,77,0,Demo requested in the last 30 days (score 77)
+L0233,Rohan,Patel,rohan.patel@apex-logistics-14.example.com,+919865792417,Apex Logistics 14,,Opportunity,P1,72,0,"Open opportunity worth $30,000"
+L0088,Arjun,Patel,arjun.patel@cedar-health-60.example.com,,Cedar Health 60,,SQL,P1,70,0,Demo requested in the last 30 days (score 70)
+L0154,Rohan,Das,rohan.das@zen-mobility-65.example.com,,Zen Mobility 65,,SQL,P1,70,0,Demo requested in the last 30 days (score 70)
+L0173,Maya,Das,maya.das@cedar-studio-15.example.com,,Cedar Studio 15,a.rao,SQL,P1,68,0,Score 68 is at least 60
+L0191,Zara,Das,zara.das@summit-systems-7.example.com,,Summit Systems 7,m.chen,SQL,P1,67,0,Demo requested in the last 30 days (score 67)
+L0172,Rohan,Nguyen,rohan.nguyen@zen-health-97.example.com,,Zen Health 97,m.chen,Opportunity,P1,66,0,"Open opportunity worth $30,000"
+L0142,Nina,Silva,nina.silva@blue-logistics-99.example.com,+919880327779,Blue Logistics 99,m.chen,Opportunity,P1,66,0,"Open opportunity worth $30,000"
+L0213,Rohan,Fox,rohan.fox@apex-systems-42.example.com,8045551739,Apex Systems 42,s.ali,SQL,P1,66,0,Demo requested in the last 30 days (score 66)
+L0145,Noah,Das,noah.das@blue-retail-12.example.com,,Blue Retail 12,m.chen,SQL,P1,66,0,Demo requested in the last 30 days (score 66)
+L0227,Dev,Khan,dev.khan@summit-logistics-83.example.com,,Summit Logistics 83,a.rao,SQL,P1,61,0,Demo requested in the last 30 days (score 61)
+L0141,Emma,Fox,emma.fox@zen-foods-10.example.com,,Zen Foods 10,m.chen,SQL,P1,61,0,Score 61 is at least 60
+L0207,Zara,Khan,zara.khan@bright-retail-40.example.com,,Bright Retail 40,s.ali,SQL,P1,54,0,Demo requested in the last 30 days (score 54)
+L0239,Dev,Patel,dev.patel@pioneer-systems-54.example.com,,Pioneer Systems 54,,Opportunity,P1,46,0,"Open opportunity worth $15,000"
+L0158,Omar,Walker,omar.walker@zen-studio-12.example.com,+919836692577,Zen Studio 12,s.ali,Opportunity,P2,81,0,"Open opportunity worth $15,000"
+L0147,Sofia,Rossi,sofia.rossi@orbit-systems-26.example.com,+919816991067,Orbit Systems 26,m.chen,Opportunity,P2,73,0,"Open opportunity worth $8,000"
+L0016,Ethan,Müller,ethan.muller@north-studio-98.example.com,,North Studio 98,k.dsouza,Opportunity,P2,73,0,"Open opportunity worth $8,000"
+L0081,Omar,Iyer,omar.iyer@apex-studio-74.example.com,+919885986307,Apex Studio 74,k.dsouza,Opportunity,P2,72,0,"Open opportunity worth $48,000"
+L0033,Isha,Rossi,isha.rossi@nova-finance-45.example.com,+919834347841,Nova Finance 45,,Opportunity,P2,69,0,"Open opportunity worth $48,000"
+L0098,Zara,Nguyen,zara.nguyen@orbit-health-5.example.com,+919812694823,Orbit Health 5,a.rao,Opportunity,P2,68,0,"Open opportunity worth $48,000"
+L0122,Olivia,Silva,olivia.silva@blue-health-27.example.com,,Blue Health 27,,Opportunity,P2,68,0,"Open opportunity worth $30,000"
+L0124,Chloe,Brown,chloe.brown@cedar-studio-19.example.com,4265555140,Cedar Studio 19,,Opportunity,P2,68,0,"Open opportunity worth $15,000"
+L0083,Sofia,Roy,sofia.roy@cedar-finance-55.example.com,+919828767690,Cedar Finance 55,m.chen,Opportunity,P2,63,0,"Open opportunity worth $15,000"
+L0036,Noah,Mehta,noah.mehta@north-labs-33.example.com,+919833286644,North Labs 33,,Opportunity,P2,56,0,"Open opportunity worth $8,000"
+L0190,Nina,Khan,nina.khan@summit-labs-82.example.com,6615557750,Summit Labs 82,,SQL,P2,56,0,Marked Qualified by sales (score 56)
+L0113,Hana,Lee,hana.lee@apex-mobility-4.example.com,,Apex Mobility 4,a.rao,SQL,P2,54,0,Marked Qualified by sales (score 54)
+L0222,Noah,Smith,noah.smith@apex-labs-73.example.com,,Apex Labs 73,,Opportunity,P2,54,0,"Open opportunity worth $48,000"
+L0012,Maya,Singh,maya.singh@summit-health-84.example.com,+919814164775,Summit Health 84,,SQL,P2,52,0,Marked Qualified by sales (score 52)
+L0051,Zara,Brown,zara.brown@zen-finance-7.example.com,,Zen Finance 7,,MQL,P3,42,0,Score 42 is at least 30
+L0192,Zara,Garcia,zara.garcia@apex-retail-13.example.com,4045557152,Apex Retail 13,k.dsouza,MQL,P3,38,0,Score 38 is at least 30
+L0060,Noah,Nguyen,noah.nguyen@apex-studio-57.example.com,+919837568520,Apex Studio 57,,MQL,P3,38,0,Score 38 is at least 30
+L0035,Liam,Müller,liam.muller@zen-foods-74.example.com,+919895918360,Zen Foods 74,s.ali,MQL,P3,36,0,Score 36 is at least 30
+L0050,Ethan,Müller,ethan.muller@zen-labs-41.example.com,,Zen Labs 41,a.rao,MQL,P3,36,0,Score 36 is at least 30
+L0209,Ethan,Iyer,ethan.iyer@bright-studio-1.example.com,,Bright Studio 1,k.dsouza,MQL,P3,36,0,Score 36 is at least 30
+L0220,Emma,Müller,emma.muller@cedar-health-21.example.com,,Cedar Health 21,a.rao,MQL,P3,36,0,Score 36 is at least 30
+L0105,Nina,Khan,nina.khan@bright-mobility-2.example.com,,Bright Mobility 2,k.dsouza,MQL,P3,34,0,Score 34 is at least 30
+L0082,Zara,Kapoor,zara.kapoor@orbit-logistics-2.example.com,,Orbit Logistics 2,a.rao,MQL,P3,32,0,Score 32 is at least 30
+L0117,Olivia,Costa,olivia.costa@zen-works-66.example.com,+919887652255,Zen Works 66,s.ali,MQL,P3,31,0,Score 31 is at least 30
+L0026,Dev,Iyer,dev.iyer@nova-logistics-85.example.com,,Nova Logistics 85,k.dsouza,MQL,P3,31,0,Score 31 is at least 30
+L0096,Rohan,Roy,rohan.roy@north-finance-39.example.com,,North Finance 39,m.chen,MQL,P3,30,0,Score 30 is at least 30
+L0044,Maya,Müller,maya.muller@nova-health-48.example.com,,Nova Health 48,m.chen,MQL,P3,30,0,Score 30 is at least 30
+L0076,Rohan,Fox,rohan.fox@cedar-mobility-15.example.com,,Cedar Mobility 15,m.chen,MQL,P3,30,0,Score 30 is at least 30

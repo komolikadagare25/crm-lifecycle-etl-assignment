@@ -1,0 +1,44 @@
+source,record_id,reason,raw_record
+leads,L8000,missing email,L8000 | Anon | Visitor0 |  |  |  |  |  |  | Website | New | 2026-11-09 | 
+leads,L8001,missing email,L8001 | Anon | Visitor1 |  |  |  |  |  |  | Website | New | 2026-10-31 | 
+leads,L8002,missing email,L8002 | Anon | Visitor2 |  |  |  |  |  |  | Website | New | 2026-11-04 | 
+leads,L8003,missing email,L8003 | Anon | Visitor3 |  |  |  |  |  |  | Website | New | 2026-11-02 | 
+leads,L8004,missing email,L8004 | Anon | Visitor4 |  |  |  |  |  |  | Website | New | 2026-10-28 | 
+leads,L8500,invalid email,L8500 | Bad | Email0 | john.doe@@mail.com |  | Test Co | 10 | Retail | India | Trade Show | New | 2026-09-26 | 
+leads,L8501,invalid email,L8501 | Bad | Email1 | no-at-sign.com |  | Test Co | 10 | Retail | India | Trade Show | New | 2026-10-22 | 
+leads,L8502,invalid email,L8502 | Bad | Email2 | a@b |  | Test Co | 10 | Retail | India | Trade Show | New | 2026-10-16 | 
+leads,L8503,invalid email,L8503 | Bad | Email3 | x y@z.com |  | Test Co | 10 | Retail | India | Trade Show | New | 2026-09-23 | 
+leads,L9001,duplicate merged into L0134,L9001 | Hana | Patel |   HANA.PATEL@BRIGHT-WORKS-57.EXAMPLE.COM  |  | Bright Works 57 | 12 | Manufacturing | Germany | Trade Show | Lost | 2026-11-12 | k.dsouza
+leads,L9002,duplicate merged into L0189,L9002 | Isha | Singh | Isha.Singh@Pioneer-Labs-57.Example.Com |  | Pioneer Labs 57 | 80 | Education | UAE | Paid Search | new | 2026-11-12 | a.rao
+leads,L9003,duplicate merged into L0064,L9003 | Dev | Silva |   DEV.SILVA@SUMMIT-WORKS-27.EXAMPLE.COM  |  | Summit Works 27 | 250 | Software | UK | Webinar | Converted | 2026-11-12 | 
+leads,L9004,duplicate merged into L0027,L9004 | Lucas | Nguyen | Lucas.Nguyen@Nova-Works-38.Example.Com |  | Nova Works 38 | 250 | Healthcare | United Kingdom | Outbound | New | 2026-11-12 | m.chen
+leads,L9005,duplicate merged into L0084,L9005 | Noah | Lee |   NOAH.LEE@ZEN-FOODS-47.EXAMPLE.COM  |  | Zen Foods 47 |  | Software | India | Referral | New | 2026-11-12 | a.rao
+leads,L9008,duplicate merged into L0050,L9008 | Ethan | Müller | Ethan.Muller@Zen-Labs-41.Example.Com |  | Zen Labs 41 | 250 | Software | US | Webinar | working | 2026-11-12 | a.rao
+leads,L9009,duplicate merged into L0211,L9009 | Dev | Roy |   DEV.ROY@NOVA-FOODS-46.EXAMPLE.COM  |  | Nova Foods 46 | 650 | Healthcare | UK | Website | Working | 2026-11-12 | m.chen
+leads,L9000,duplicate merged into L0097,L9000 | Liam | Müller | Liam.Muller@Orbit-Logistics-34.Example.Com |  | Orbit Logistics 34 | 80 | Software | India | Website | Disqualified | 2026-11-13 | s.ali
+leads,L9006,duplicate merged into L0133,L9006 | Rohan | Brown | Rohan.Brown@Cedar-Studio-72.Example.Com |  | Cedar Studio 72 | 650 | Manufacturing | US | Outbound | Converted | 2026-11-15 | s.ali
+leads,L9007,duplicate merged into L0150,L9007 | Sofia | Patel |   SOFIA.PATEL@ZEN-FOODS-85.EXAMPLE.COM  |  | Zen Foods 85 | 650 | Manufacturing | IN | Website | Working | 2026-11-15 | 
+activities,A00943,lead_id not found or lead was rejected,A00943 | L8000 | web_visit | 2026-11-14
+activities,A00944,lead_id not found or lead was rejected,A00944 | L8001 | web_visit | 2026-11-16
+activities,A00945,lead_id not found or lead was rejected,A00945 | L8002 | web_visit | 2026-11-15
+activities,A00946,lead_id not found or lead was rejected,A00946 | L8003 | web_visit | 2026-11-09
+activities,A00947,lead_id not found or lead was rejected,A00947 | L8004 | web_visit | 2026-11-09
+activities,A00948,lead_id not found or lead was rejected,A00948 | L7771 | web_visit | 2026-10-23
+activities,A00949,lead_id not found or lead was rejected,A00949 | L7772 | web_visit | 2026-11-11
+activities,A00950,lead_id not found or lead was rejected,A00950 | L7773 | web_visit | 2026-10-30
+activities,A00951,lead_id not found or lead was rejected,A00951 | L7774 | web_visit | 2026-10-22
+activities,A00952,lead_id not found or lead was rejected,A00952 | L7775 | web_visit | 2026-11-01
+activities,A00953,lead_id not found or lead was rejected,A00953 | L7776 | web_visit | 2026-10-23
+activities,A00954,activity_date is in the future,A00954 | L0189 | demo_request | 2026-12-23
+activities,A00955,activity_date is in the future,A00955 | L0072 | demo_request | 2026-12-01
+activities,A00956,activity_date is in the future,A00956 | L0166 | demo_request | 2026-12-18
+activities,A00957,activity_date is in the future,A00957 | L0023 | demo_request | 2026-11-26
+activities,A00586,repeated id,A00586 | L0145 | web_visit | 2026-11-15
+activities,A00646,repeated id,A00646 | L0162 | meeting | 2026-10-06
+activities,A00816,repeated id,A00816 | L0210 | call | 2026-05-14
+activities,A00791,repeated id,A00791 | L0205 | demo_request | 06-Nov-2026
+activities,A00725,repeated id,A00725 | L0185 | web_visit | 2026-11-15
+activities,A00317,repeated id,A00317 | L0081 | demo_request | 2026-11-15
+orders,O00067,lead_id not found or lead was rejected,O00067 | L7771 | 2026-09-28 | 9000 | 2027-09-12
+orders,O00068,lead_id not found or lead was rejected,"O00068 | L7772 | 2026-10-12 | $9,000 | 2027-09-12"
+tickets,T00082,lead_id not found or lead was rejected,T00082 | L7773 | 2026-11-12 | Open | High

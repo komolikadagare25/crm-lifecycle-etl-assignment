@@ -1,0 +1,23 @@
+lead_id,first_name,last_name,email,phone,company,owner,stage,priority,score,lifetime_value,reason
+L0040,Kabir,Singh,kabir.singh@blue-foods-7.example.com,,Blue Foods 7,a.rao,Opportunity,P1,79,0,"Open opportunity worth $65,000"
+L0178,Dev,Iyer,dev.iyer@cedar-finance-12.example.com,,Cedar Finance 12,a.rao,SQL,P1,78,0,Demo requested in the last 30 days (score 78)
+L0153,Omar,Walker,omar.walker@bright-works-89.example.com,+919822799546,Bright Works 89,m.chen,SQL,P1,76,0,Demo requested in the last 30 days (score 76)
+L0078,Isha,Das,isha.das@zen-works-71.example.com,,Zen Works 71,,SQL,P1,76,0,Demo requested in the last 30 days (score 76)
+L0018,Dev,Costa,dev.costa@nova-mobility-80.example.com,9575552625,Nova Mobility 80,k.dsouza,Opportunity,P1,73,0,"Open opportunity worth $65,000"
+L0094,Zara,Sharma,zara.sharma@nova-logistics-61.example.com,9855554813,Nova Logistics 61,k.dsouza,SQL,P1,72,0,Demo requested in the last 30 days (score 72)
+L0109,Maya,Iyer,maya.iyer@nova-works-94.example.com,,Nova Works 94,k.dsouza,SQL,P1,70,0,Demo requested in the last 30 days (score 70)
+L0197,Liam,Brown,liam.brown@orbit-health-11.example.com,+919833999716,Orbit Health 11,k.dsouza,Opportunity,P1,68,0,"Open opportunity worth $90,000"
+L0226,Isha,Kapoor,isha.kapoor@nova-mobility-85.example.com,7975551067,Nova Mobility 85,,Opportunity,P1,58,0,"Open opportunity worth $30,000"
+L0063,Olivia,Roy,olivia.roy@bright-foods-72.example.com,,Bright Foods 72,k.dsouza,Opportunity,P2,90,0,"Open opportunity worth $30,000"
+L0223,Hana,Das,hana.das@summit-finance-75.example.com,2105558682,Summit Finance 75,,Opportunity,P2,64,0,"Open opportunity worth $48,000"
+L0217,Aarav,Mehta,aarav.mehta@nova-works-63.example.com,6325551606,Nova Works 63,m.chen,Opportunity,P2,60,0,"Open opportunity worth $48,000"
+L0104,Dev,Sharma,dev.sharma@bright-retail-26.example.com,+919843486016,Bright Retail 26,s.ali,Opportunity,P2,56,0,"Open opportunity worth $90,000"
+L0180,Dev,Singh,dev.singh@blue-logistics-73.example.com,+919859469782,Blue Logistics 73,s.ali,SQL,P2,52,0,Marked Qualified by sales (score 52)
+L0195,Liam,Sharma,liam.sharma@orbit-systems-21.example.com,,Orbit Systems 21,,SQL,P2,43,0,Marked Qualified by sales (score 43)
+L0211,Dev,Roy,dev.roy@nova-foods-46.example.com,,Nova Foods 46,m.chen,MQL,P3,38,0,Score 38 is at least 30
+L0048,Zara,Garcia,zara.garcia@summit-labs-31.example.com,,Summit Labs 31,a.rao,MQL,P3,38,0,Score 38 is at least 30
+L0079,Dev,Singh,dev.singh@zen-foods-22.example.com,+919828687800,Zen Foods 22,k.dsouza,MQL,P3,34,0,Score 34 is at least 30
+L0186,Omar,Lee,omar.lee@zen-logistics-66.example.com,+919874174787,Zen Logistics 66,a.rao,MQL,P3,34,0,Score 34 is at least 30
+L0157,Omar,Brown,omar.brown@pioneer-retail-27.example.com,,Pioneer Retail 27,,MQL,P3,33,0,Score 33 is at least 30
+L0150,Sofia,Patel,sofia.patel@zen-foods-85.example.com,+919880574548,Zen Foods 85,,MQL,P3,32,0,Score 32 is at least 30
+L0131,Emma,Khan,emma.khan@zen-health-23.example.com,+919892510102,Zen Health 23,a.rao,MQL,P3,30,0,Score 30 is at least 30
