@@ -1,0 +1,14 @@
+{
+  "rule_version": "v1",
+  "weights": {"demo_request": 30, "meeting": 20, "call": 10, "form_submit": 10, "web_visit": 3, "email_open": 1},
+  "type_caps": {"web_visit": 15, "email_open": 5},
+  "recent_days": 30,
+  "active_days": 90,
+  "sql_score": 60,
+  "mql_score": 30,
+  "renewal_window_days": 90,
+  "onboarding_days": 90,
+  "enterprise_company_size": 500,
+  "enterprise_amount": 50000,
+  "max_reject_rate": 0.10
+}
